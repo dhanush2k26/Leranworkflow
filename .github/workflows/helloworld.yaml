@@ -1,0 +1,11 @@
+name: "hello world"
+
+on:
+  workflow_dispatch:
+
+jobs:
+  makka:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print current date
+        run: date
